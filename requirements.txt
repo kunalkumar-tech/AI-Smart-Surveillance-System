@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+flask
+pyttsx3
+pandas
+face-recognition
+dlib
+numpy
